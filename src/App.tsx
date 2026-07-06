@@ -19,6 +19,8 @@ import PublicFormAufgaben from '@/pages/public/PublicForm_Aufgaben';
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const AufgabeAnlegenPage = lazy(() => import('@/pages/intents/AufgabeAnlegenPage'));
+const BaustelleAbschliessenPage = lazy(() => import('@/pages/intents/BaustelleAbschliessenPage'));
 // </custom:imports>
 
 export default function App() {
@@ -43,6 +45,8 @@ export default function App() {
                 <Route path="aufgaben/:id" element={<AufgabenDetailPage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/aufgabe-anlegen" element={<Suspense fallback={null}><AufgabeAnlegenPage /></Suspense>} />
+                <Route path="intents/baustelle-abschliessen" element={<Suspense fallback={null}><BaustelleAbschliessenPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
