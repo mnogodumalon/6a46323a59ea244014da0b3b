@@ -1,0 +1,5 @@
+- Baustellen (baustellen): name[string/text], strasse[string/text], hausnummer[string/text], plz[string/text], ort[string/text], projektleiter_vorname[string/text], projektleiter_nachname[string/text], startdatum[date/date], enddatum[date/date], status_baustelle[lookup/select], anmerkungen_baustelle[string/textarea]
+- Gewerke (gewerke): name[string/text], beschreibung[string/textarea], verantwortlicher_vorname[string/text], verantwortlicher_nachname[string/text], telefon[string/tel], email[string/email]
+- Aufgaben (aufgaben): titel[string/text], beschreibung_aufgabe[string/textarea], baustelle[applookup/select], gewerk[applookup/select], verantwortlicher_vorname[string/text], verantwortlicher_nachname[string/text], frist[date/date], status[lookup/radio], prioritaet[lookup/radio], anmerkungen[string/textarea], foto[file]
+  → baustelle links to app_id 6a463109f7a4549941655156
+  → gewerk links to app_id 6a46310c9e37fda7b57c087f

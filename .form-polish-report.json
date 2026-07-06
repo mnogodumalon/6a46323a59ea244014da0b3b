@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "Baustellen": {
+      "placeholders_set": 10,
+      "defaults_keys": ["startdatum", "status_baustelle"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten (Adresse, Kontaktinformationen). Kein Numerikfeld und keine Lookup-Kette für Preisberechnung vorhanden. Dauer (Start-/Enddatum) ist optional und dient nur zu Informationszwecken, nicht als Rechenbasis."
+    },
+    "Gewerke": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten eines Handwerkers/Dienstleisters (Name, Beschreibung, Kontakt). Kein Numerikfeld, keine Datumspaare, keine Berechnung möglich."
+    },
+    "Aufgaben": {
+      "placeholders_set": 10,
+      "defaults_keys": ["frist", "status"],
+      "computed_keys": [],
+      "reason": "Kernaufgabenverwaltung mit zwei Applookups (Baustelle, Gewerk) für Kontextinformation. Kein Numerikfeld für Preise oder Kosten. Die Frist ist ein einzelnes Datum ohne Enddatum-Pendant, daher keine Dauer-Berechnung sinnvoll. Status und Priorität sind reine Metadaten."
+    }
+  }
+}

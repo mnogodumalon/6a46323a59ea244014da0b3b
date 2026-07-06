@@ -1,0 +1,35 @@
+{
+  "BaustellenDialog.tsx": {
+    "name": "z. B. Wohnbau Hauptstraße",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 42",
+    "plz": "z. B. 10115",
+    "ort": "z. B. Berlin",
+    "projektleiter_vorname": "z. B. Hans",
+    "projektleiter_nachname": "z. B. Müller",
+    "startdatum": "Wann startet die Baustelle?",
+    "enddatum": "Geplantes Ende?",
+    "status_baustelle": "Wähle einen Status",
+    "anmerkungen_baustelle": "Besonderheiten, Risiken, Anmerkungen..."
+  },
+  "GewerkeDialog.tsx": {
+    "name": "z. B. Elektro Wagner",
+    "beschreibung": "Leistungen, Spezialisierungen, Besonderheiten...",
+    "verantwortlicher_vorname": "z. B. Maria",
+    "verantwortlicher_nachname": "z. B. Schmidt",
+    "telefon": "z. B. +49 30 123456",
+    "email": "z. B. maria@elektro-wagner.de"
+  },
+  "AufgabenDialog.tsx": {
+    "titel": "z. B. Statik-Prüfung durchführen",
+    "beschreibung_aufgabe": "Was ist zu tun, Akzeptanzkriterien, Hinweise...",
+    "baustelle": "Baustelle auswählen",
+    "gewerk": "Gewerk wählen",
+    "verantwortlicher_vorname": "z. B. Klaus",
+    "verantwortlicher_nachname": "z. B. Bauer",
+    "frist": "Bis wann muss es fertig sein?",
+    "status": "Status auswählen",
+    "prioritaet": "Wie dringend?",
+    "anmerkungen": "Abhängigkeiten, Blockers, Notizen..."
+  }
+}

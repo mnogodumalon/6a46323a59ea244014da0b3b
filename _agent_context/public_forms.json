@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "baustellen",
+      "app_id": "6a463109f7a4549941655156",
+      "path": "/rest/apps/6a463109f7a4549941655156/records",
+      "allowed_fields": [
+        "name",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "ort",
+        "projektleiter_vorname",
+        "projektleiter_nachname",
+        "startdatum",
+        "enddatum",
+        "status_baustelle",
+        "anmerkungen_baustelle"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Baustellen — Formular"
+    },
+    {
+      "entity": "gewerke",
+      "app_id": "6a46310c9e37fda7b57c087f",
+      "path": "/rest/apps/6a46310c9e37fda7b57c087f/records",
+      "allowed_fields": [
+        "name",
+        "beschreibung",
+        "verantwortlicher_vorname",
+        "verantwortlicher_nachname",
+        "telefon",
+        "email"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Gewerke — Formular"
+    },
+    {
+      "entity": "aufgaben",
+      "app_id": "6a46310d97d07bdac5950888",
+      "path": "/rest/apps/6a46310d97d07bdac5950888/records",
+      "allowed_fields": [
+        "titel",
+        "beschreibung_aufgabe",
+        "verantwortlicher_vorname",
+        "verantwortlicher_nachname",
+        "frist",
+        "status",
+        "prioritaet",
+        "anmerkungen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Aufgaben — Formular"
+    }
+  ]
+}
